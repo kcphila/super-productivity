@@ -379,5 +379,18 @@
       "downloadUrl": "https://github.com/abhilesh/sp-vikunja/releases/download/v0.2.1/vikunja-super-productivity-plugin-0.2.1.zip",
       "sha256": "28df872f8439954dfd1c78dd9e747eed9d2b3de460fbfc52a86e103849f7eca6"
     }
+  },
+  {
+    "name": "Groundhog Day",
+    "shortDescription": "Uncheck all of the 'Done' tasks to relive the day over and over again. This plugin adds an action icon in the upper-right corner of the interface.",
+    "url": "https://github.com/kcphila/super-productivity-groundhog-day",
+    "author": "Kevin Crouse",
+    "authorUrl": "https://github.com/kcphila",
+    "id": "kcphila-groundhog-day",
+    "release": {
+      "version": "1.0.1",
+      "downloadUrl": "https://github.com/kcphila/super-productivity-groundhog-day/releases/download/v1.0.1/groundhog-day-1.0.1.zip",
+      "sha256": "2154628897d8f04cd6f5936ec573a21b42b4ce74d77158354d52a2ddb47a9d06"
+    }
   }
 ]
